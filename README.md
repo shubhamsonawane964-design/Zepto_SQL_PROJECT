@@ -253,4 +253,4 @@ Zepto-SQL-Analysis/
 
 ---
 
-## ⭐ If you found this project helpful, consider giving it a Star!
+
